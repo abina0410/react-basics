@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+h1{
+  color: rgb(196, 4, 4);
+ 
+}
+
+h2{
+  color: blueviolet;
+}
+
